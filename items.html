@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Bag — Oggetti</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <img src="icon-192.png" alt="Smart Bag" class="app-icon" />
+      <div>
+        <h1>Oggetti zaino</h1>
+        <p class="subtitle">Lista completa degli oggetti monitorati</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="card items-card detailed">
+        <ul id="fullItemsList" class="full-items-list">
+          <!-- Popolato da items.js -->
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="items.js"></script>
+</body>
+</html>

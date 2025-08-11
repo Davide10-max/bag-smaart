@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Bag — Home</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <img src="icon-192.png" alt="Smart Bag" class="app-icon" />
+      <div>
+        <h1>Smart Bag</h1>
+        <p class="subtitle">Controlla peso, oggetti e sicurezza</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="card weight-card">
+        <div class="card-header">
+          <h2>Peso zaino</h2>
+          <a class="link-arrow" href="weight.html" title="Vai alla pagina del peso">▶</a>
+        </div>
+        <div class="circle" id="mainWeight">
+          <span id="weightValue">-- kg</span>
+        </div>
+      </section>
+
+      <section class="card items-card">
+        <div class="card-header">
+          <h2>Oggetti principali</h2>
+          <a class="link-arrow" href="items.html" title="Vedi tutti gli oggetti">▶</a>
+        </div>
+        <ul id="mainItems" class="main-items-list">
+          <!-- Popolato da script.js -->
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <footer class="index-footer">
+    <div class="lock-container" aria-hidden="true">
+      <div class="lock locked" title="Lucchetto chiuso"></div>
+      <div class="lock unlocked" title="Lucchetto aperto"></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
